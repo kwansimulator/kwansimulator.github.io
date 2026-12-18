@@ -1,0 +1,310 @@
+<html>
+<head>
+    <title>Ms. Kwan Simulator</title>
+
+    <script>
+        function enterGame() {
+        document.body.innerHTML = ``;
+        setTimeout(function(){
+        document.body.innerHTML = `<center>
+        <div style="height:13%"></div>
+        <h1 style="font-size:44px;">Ms. Kwan Simulator REBORN</h1>
+        <img src="res/kwan.jpg" style="width:300px;height:300px;"><p>be ready to get really FUCKING scared</p>
+        <audio autoplay><source src="res/roblox.mp3" type="audio/mpeg"></audio>
+        <div style="height:3%"></div>
+        <a onclick="playGame()" style="cursor:pointer;color:black;font-size:22px;background:gray;border-radius:10px;padding:10px;border-style:solid;border-width:3px;border-color:red;">PLAY GAME</a>
+        </center>`;
+        },2000,false);
+        };
+    </script>
+
+    <script>
+        function playGame() {
+        document.body.innerHTML = ``;
+        setTimeout(function(){
+        document.body.innerHTML = `<audio id="shattersound" volume="0.1" autoplay><source src="res/shatter.mp3" type="audio/mpeg"></audio>`;
+        document.getElementById("shattersound").volume = 0.1;
+        },1000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">What the FUCK was that?</h1></center>`;
+        },6000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = ``;
+        },8500,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">Check it out?</h1></center>`;
+        },10000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">Check it out?</h1>
+        <div style="height:7%"></div>
+        <a onclick="backtosleep()" style="cursor:pointer;color:black;font-size:22px;background:gray;border-radius:10px;padding:10px;border-style:solid;border-width:3px;border-color:red;">Go Back to Sleep</a>
+        <a style="user-select:none;color:black;opacity:0;">inputinputinput</a>
+        <a onclick="checkitout()" style="cursor:pointer;color:black;font-size:22px;background:gray;border-radius:10px;padding:10px;border-style:solid;border-width:3px;border-color:red;">Check It Out</a>
+        </center>`;
+        },11000,false);
+
+        };
+    </script>
+
+    <script>
+        function backtosleep() {
+        document.body.innerHTML = ``;
+        setTimeout(function(){
+        document.body.innerHTML = `<audio id="snoresound" volume="0.5" autoplay><source src="res/snore.mp3" type="audio/mpeg"></audio>`;
+        document.getElementById("snoresound").volume = 0.5;
+        },3000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = ``;
+        },6000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">I keep waking up. What was that glass sound anyway?</h1></center>`;
+        },8500,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">Investigate the noise?</h1></center>`;
+        },11000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">Investigate the noise?</h1>
+        <div style="height:7%"></div>
+        <a onclick="backtosleepagain()" style="cursor:pointer;color:black;font-size:22px;background:gray;border-radius:10px;padding:10px;border-style:solid;border-width:3px;border-color:red;">Right Back to Bed</a>
+        <a style="user-select:none;color:black;opacity:0;">inputinputinput</a>
+        <a onclick="checkitout()" style="cursor:pointer;color:black;font-size:22px;background:gray;border-radius:10px;padding:10px;border-style:solid;border-width:3px;border-color:red;">Investigate</a>
+        </center>`;
+        },12000,false);
+
+        };
+    </script>
+
+    <script>
+        function backtosleepagain() {
+        document.body.innerHTML = `<audio id="sheetsound" volume="1" autoplay><source src="res/sheets.mp3" type="audio/mpeg"></audio>`;
+        document.getElementById("sheetsound").volume = 1;
+        setTimeout(function(){
+        document.body.innerHTML = `<audio id="fartsound" volume="0.5" autoplay><source src="res/fart.mp3" type="audio/mpeg"></audio>`;
+        document.getElementById("fartsound").volume = 0.5;
+        },7000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">Sleep Paralysis Ending</h1></center>
+        <audio autoplay><source src="res/ending_sleepparalysis.mp3" type="audio/mpeg"></audio>`;
+        document.body.style.background = "URL(res/ending_sleepparalysis.jpg)";
+        document.body.style.backgroundSize="cover";
+        },11500,false);
+
+        };
+    </script>
+
+    <script>
+        function checkitout() {
+        document.body.innerHTML = ``;
+        setTimeout(function(){
+        document.body.style.background = "URL(res/hallway.jpg)";
+        document.body.style.backgroundSize="cover";
+        },3000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">Nothing. Back to sleep i guess.</h1></center>`;
+        },5000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<audio volume="0.5" id="jumpscaresound" autoplay><source src="res/jumpscare.mp3" type="audio/mpeg"></audio>`;
+        document.getElementById("jumpscaresound").volume = 0.5;
+        document.body.style.background = "URL(res/hallwaykwan.jpg)";
+        document.body.style.backgroundSize="cover";
+        },7000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">FUCK. Shes here bro</h1></center>`;
+        },9500,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">What do we do?</h1>
+        <div style="height:7%"></div>
+        <a onclick="gowithkwan()" style="cursor:pointer;color:black;font-size:22px;background:gray;border-radius:10px;padding:10px;border-style:solid;border-width:3px;border-color:red;">Go With Her</a>
+        <a style="user-select:none;color:black;opacity:0;">inputinputinput</a>
+        <a onclick="runfromkwan()" style="cursor:pointer;color:black;font-size:22px;background:gray;border-radius:10px;padding:10px;border-style:solid;border-width:3px;border-color:red;">Run</a>
+        </center>`;
+        },12000,false);
+
+        };
+    </script>
+
+    <script>
+        function gowithkwan() {
+        document.body.innerHTML = ``;
+        document.body.style.background="black";
+        setTimeout(function(){
+        document.head.innerHTML = `<audio volume="0.1" id="germanysound" autoplay><source src="res/germany.mp3#t=8" type="audio/mpeg"></audio>
+        <center><div style="height:37%"></div><h1 id="centertext" style="font-size:34px;"></h1></center>`;
+        document.getElementById("germanysound").volume = 0.03;
+        document.body.style.background = "URL(res/chamber.jpg)";
+        document.body.style.backgroundSize="cover";
+        },4000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">Fuck.</h1></center>`;
+        },5000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">We need to get the hell out of here.</h1></center>`;
+        },7000,false);
+
+        setTimeout(function(){
+        document.getElementById("centertext").innerHTML = "";
+        },9000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">How should we escape?</h1>
+        <div style="height:7%"></div>
+        <a onclick="thebars()" style="cursor:pointer;color:black;font-size:22px;background:gray;border-radius:10px;padding:10px;border-style:solid;border-width:3px;border-color:red;">Through the Bars</a>
+        <a style="user-select:none;color:black;opacity:0;">inputinputinput</a>
+        <a onclick="thevent()" style="cursor:pointer;color:black;font-size:22px;background:gray;border-radius:10px;padding:10px;border-style:solid;border-width:3px;border-color:red;">Through the Vent</a>
+        </center>`;
+        },10500,false);
+
+        };
+    </script>
+
+    <script>
+        function thebars() {
+        document.body.innerHTML = ``;
+        document.body.style.background="black";
+        setTimeout(function(){
+        document.body.innerHTML = `<audio volume="0.1" id="shotsound" autoplay><source src="res/shot.mp3#t=2" type="audio/mpeg"></audio>
+        <center><div style="height:37%"></div><h1 id="centertext" style="font-size:34px;"></h1></center>`;
+        document.getElementById("shotsound").volume = 0.4;
+        document.body.style.background = "URL(res/shot.jpg)";
+        document.body.style.backgroundSize="cover";
+        document.getElementById("germanysound").pause();
+        },4000,false);
+
+        setTimeout(function(){
+        document.body.style.background = "black";
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">Mag Dumped Ending</h1></center>`;
+        },7000,false);
+
+        };
+    </script>
+
+    <script>
+        function thevent() {
+        document.body.innerHTML = ``;
+        document.body.style.background="black";
+
+        setTimeout(function(){
+        document.body.style.background = "URL(res/vent.jpg)";
+        document.body.style.backgroundSize="cover";
+        },3000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<audio volume="0.1" id="scarysound" autoplay><source src="res/scary.mp3#t=1" type="audio/mpeg"></audio>
+        <center><div style="height:37%"></div><h1 id="centertext" style="font-size:34px;"></h1></center>`;
+        document.getElementById("scarysound").volume = 0.4;
+        document.body.style.background = "URL(res/ventkwan.jpg)";
+        document.body.style.backgroundSize="cover";
+        },8000,false);
+
+        setTimeout(function(){
+        document.body.style.background = "URL(res/ending_gassed.jpg)";
+        document.body.style.backgroundSize="cover";
+        document.body.innerHTML = `<audio loop volume="0.3" id="gassedsound" autoplay><source src="res/ending_gassed.mp3" type="audio/mpeg"></audio>
+        <center><div style="height:37%"></div><h1 style="font-size:34px;">Gassed Ending</h1></center>`;
+        document.getElementById("germanysound").pause();
+        document.getElementById("gassedsound").volume = 0.3;
+        },13000,false);
+
+        };
+    </script>
+
+    <script>
+        function runfromkwan() {
+        document.body.innerHTML = `<audio volume="0.5" id="closetsound" autoplay><source src="res/closet.mp3" type="audio/mpeg"></audio>`;
+        document.getElementById("closetsound").volume = 0.5;
+        document.body.style.background="black";
+        setTimeout(function(){
+        document.body.style.background = "URL(res/closet.jpg)";
+        document.body.style.backgroundSize="cover";
+        document.body.style.backgroundPosition="center";
+        document.head.innerHTML = `<audio volume="0.1" id="lockdownsound" autoplay><source src="res/lockdown.mp3#t=8" type="audio/mpeg"></audio>
+        <center><div style="height:37%"></div><h1 id="centertext" style="font-size:34px;"></h1></center>`;
+        document.getElementById("lockdownsound").volume = 0.1;
+        },3000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">I should be safe in here.</h1></center>`;
+        },5000,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = ``;
+        },8000,false);
+
+        setTimeout(function(){
+        document.body.style.background = "URL(res/closetkwan.jpg)";
+        document.getElementById("lockdownsound").pause();
+        document.body.style.backgroundSize="cover";
+        document.body.style.backgroundPosition="center";
+        },9500,false);
+
+        setTimeout(function(){
+        document.getElementById("lockdownsound").play();
+        document.body.style.background = "black";
+        document.body.innerHTML = `<audio id="punchsound" autoplay><source src="res/punch.mp3#t=1.5" type="audio/mpeg"></audio>`;
+        },11000,false);
+
+        setTimeout(function(){
+        document.body.style.background = "URL(res/outsideroad.jpg)";
+        document.body.style.backgroundSize="cover";
+        document.body.style.backgroundPosition="bottom";
+        },13500,false);
+
+        setTimeout(function(){
+        document.body.style.background = "URL(res/kwanoutsidehouse.jpg)";
+        document.body.style.backgroundSize="cover";
+        document.body.style.backgroundPosition="bottom";
+        },15000,false);
+
+        setTimeout(function(){
+        document.body.style.background = "URL(res/kwanonroad.jpg)";
+        document.body.style.backgroundSize="cover";
+        document.body.style.backgroundPosition="bottom";
+        },16000,false);
+
+                setTimeout(function(){
+        document.getElementById("lockdownsound").pause();
+        document.body.innerHTML = `<audio id="kwanranoversound" autoplay><source src="res/carcrash.mp3" type="audio/mpeg"></audio>`;
+        document.body.style.background = "URL(res/kwanranover.jpg)";
+        document.body.style.backgroundSize="cover";
+        document.body.style.backgroundPosition="bottom";
+        },16600,false);
+
+        setTimeout(function(){
+        document.body.innerHTML = `<center><div style="height:37%"></div><h1 style="font-size:34px;">well damn</h1></center>`;
+        },19500,false);
+
+                        setTimeout(function(){
+        document.body.innerHTML = `<audio id="goodendingsound" autoplay><source src="res/ending_goodending.mp3" type="audio/mpeg"></audio>
+        <center><div style="height:37%"></div><h1 style="font-size:34px;">Good Ending</h1></center>`;
+        document.body.style.background = "URL(res/ending_goodending.jpg)";
+        document.body.style.backgroundSize="cover";
+        document.body.style.backgroundPosition="bottom";
+        },22200,false);
+
+        };
+    </script>
+
+</head>
+<body style="background: black; color: red; font-family: Arial; background-size: cover; background-position: center; background-repeat: no-repeat; background-attachment: fixed; ">
+    <center>
+        <div style="height:33%"></div>
+        <h1>Ms. Kwan Simulator</h1>
+        <p style="cursor:pointer;text-decoration:underline;" onclick="enterGame()">CLICK TO PLAY</p>
+    </center>
+</body>
+</html>
